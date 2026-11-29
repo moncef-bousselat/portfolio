@@ -12,10 +12,10 @@
     "test": "node --test \"src/**/*.test.mjs\""
   },
   "dependencies": {
-    "@astrojs/mdx": "^8.1.0",
+    "@astrojs/mdx": "^8.1.6",
     "@astrojs/rss": "^4.0.19",
-    "@astrojs/sitemap": "^3.7.4",
-    "astro": "^7.4.0",
+    "@astrojs/sitemap": "^3.7.5",
+    "astro": "^7.4.12",
     "zod": "^4.6.7"
   },
   "devDependencies": {
