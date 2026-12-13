@@ -120,7 +120,7 @@ jobs:
           terraform_wrapper: false
 
       - name: Assume the plan role
-        uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd # v6.3.0
+        uses: aws-actions/configure-aws-credentials@45666896f5d8e0f10ae255413f3a4cdd03bdc8f5 # v6.3.1
         with:
           role-to-assume: ${{ secrets.AWS_ROLE_PLAN }}
           aws-region: ${{ vars.AWS_REGION }}
@@ -163,7 +163,7 @@ jobs:
           terraform_wrapper: false
 
       - name: Assume the apply role
-        uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd # v6.3.0
+        uses: aws-actions/configure-aws-credentials@45666896f5d8e0f10ae255413f3a4cdd03bdc8f5 # v6.3.1
         with:
           role-to-assume: ${{ secrets.AWS_ROLE_APPLY }}
           aws-region: ${{ vars.AWS_REGION }}
@@ -205,7 +205,7 @@ jobs:
           path: site/dist
 
       - name: Assume the deploy role
-        uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd # v6.3.0
+        uses: aws-actions/configure-aws-credentials@45666896f5d8e0f10ae255413f3a4cdd03bdc8f5 # v6.3.1
         with:
           role-to-assume: ${{ secrets.AWS_ROLE_DEPLOY }}
           aws-region: ${{ vars.AWS_REGION }}
