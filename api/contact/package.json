@@ -17,8 +17,8 @@
     "@aws-sdk/client-ssm": "3.1149.0"
   },
   "devDependencies": {
-    "@types/aws-lambda": "^8.10.164",
-    "@types/node": "^24.19.1",
+    "@types/aws-lambda": "^8.10.165",
+    "@types/node": "^24.19.5",
     "esbuild": "0.28.2",
     "typescript": "~6.0.3"
   }
